@@ -25,3 +25,6 @@ npm test
 ℹ skipped 0
 ℹ todo 0
 ℹ duration_ms 169.7682
+
+
+không dùng git restore . vì thế sẽ quay lại toàn bộ code, bao gồm cả code của Nam. Vì vậy nên phải dùng git restore từng file riêng để sửa lại code agent và commit code của nam riêng
